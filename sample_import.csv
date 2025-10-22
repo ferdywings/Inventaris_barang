@@ -1,0 +1,6 @@
+Kode Barang,Nama Barang,Kategori,Satuan,Stok Awal,Lokasi Penyimpanan,Tanggal Kadaluarsa,Harga Beli,Keterangan
+BRG006,Syringe 5ml,Alat Medis,Pcs,50,Gudang A,2025-08-15,5000,Syringe sekali pakai 5ml
+BRG007,Betadine,Kebersihan,Botol,30,Gudang B,2025-12-20,25000,Antiseptik betadine
+BRG008,Gauze Steril,Alat Medis,Pak,100,Gudang A,2025-10-30,15000,Gauze steril untuk luka
+BRG009,Thermometer Digital,Alat Medis,Pcs,25,Gudang C,2026-01-15,75000,Thermometer digital
+BRG010,Face Shield,Alat Medis,Pcs,200,Gudang A,2025-11-30,12000,Face shield sekali pakai
